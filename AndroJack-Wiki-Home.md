@@ -58,7 +58,7 @@ AndroJack v1.7.0 is available across two verified distribution channels.
 Best for developers who want Marketplace installation, automatic updates, and IDE-native discovery.
 
 ```bash
-code --install-extension VIKAS9793.androjack-vscode@1.6.4
+code --install-extension VIKAS9793.androjack-vscode@1.7.0
 ```
 
 Or search **"AndroJack"** directly in the VS Code Extensions panel.
